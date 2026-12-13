@@ -5,10 +5,31 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6ca7052a-7cea-4898-b4c5-9151d612db36" name="Changes" comment=".xml file change">
+      <change afterPath="$PROJECT_DIR$/src/Tanush/session03classesobjects/RobotMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Tanush/session04inheritance/Robot.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Tanush/session04inheritance/RobotFamily.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/session03classesobjects/Robot.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/session03classesobjects/RobotMain.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/session03classesobjects/Robot.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Tanush/Robot.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/session03classesobjects/RobotMain.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Tanush/RobotMain.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/FTC-Java-GitHub-Class.iml" beforeDir="false" afterPath="$PROJECT_DIR$/FTC-Java-GitHub-Class.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/Tanush/Robot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/Tanush/RobotMain.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session01javabasics/FirstRobotProgram.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session01javabasics/GlobalVariable.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session01javabasics/LocalVariable.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session02loopsmethods/AutonomousSequence.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session02loopsmethods/AutonomousSequence2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/CompetitionRobot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/PracticeRobot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/Robot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/RobotFamily.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/CompetitionRobot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/PracticeRobot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/Robot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/RobotCommands.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/TestRobot.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Tanush/Robot.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Tanush/Robot.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -133,6 +154,7 @@
     "Application.session02javabasics.AutonomousSequence2.executor": "Run",
     "Application.session02loopsmethods.AutonomousSequence2 (1).executor": "Run",
     "Application.session02loopsmethods.AutonomousSequence2.executor": "Run",
+    "Application.session03classesobjects.RobotMain.executor": "Run",
     "CidrDebugProfileConversion": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -162,10 +184,12 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\tanus\OneDrive\Documents\VEX\Extra\FTC-Java-GitHub-Class\src\Tanush" />
+      <recent name="C:\Users\tanus\OneDrive\Documents\VEX\Extra\FTC-Java-GitHub-Class\src\session03classesobjects" />
       <recent name="$PROJECT_DIR$/src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.RobotMain">
+  <component name="RunManager" selected="Application.Robot">
     <configuration name="AutonomousSequence" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="session02loopsmethods.AutonomousSequence" />
       <module name="FTC-Java-GitHub-Class" />
@@ -192,6 +216,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Robot" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Tanush.session04inheritance.Robot" />
+      <module name="FTC-Java-GitHub-Class" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Tanush.session04inheritance.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="RobotMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Tanush.RobotMain" />
       <module name="FTC-Java-GitHub-Class" />
@@ -211,57 +248,34 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="session02loopsmethods.AutonomousSequence2 (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="25" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="session02loopsmethods.AutonomousSequence2" />
+    <configuration name="session03classesobjects.RobotMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="session03classesobjects.RobotMain" />
       <module name="FTC-Java-GitHub-Class" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="session02loopsmethods.*" />
+          <option name="PATTERN" value="session03classesobjects.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="session02loopsmethods.AutonomousSequence2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="25" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="session02loopsmethods.AutonomousSequence2" />
-      <module name="FTC-Java-GitHub-Class" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="session02loopsmethods.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="FTC-Java-GitHub-Class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <list>
       <item itemvalue="Application.Unnamed" />
+      <item itemvalue="Application.Robot" />
+      <item itemvalue="Application.session03classesobjects.RobotMain" />
       <item itemvalue="Application.AutonomousSequence" />
       <item itemvalue="Application.AutonomousSequence2" />
-      <item itemvalue="Application.session02loopsmethods.AutonomousSequence2 (1)" />
       <item itemvalue="Application.RobotMain" />
-      <item itemvalue="Application.session02loopsmethods.AutonomousSequence2" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Robot" />
+        <item itemvalue="Application.session03classesobjects.RobotMain" />
         <item itemvalue="Application.RobotMain" />
         <item itemvalue="Application.AutonomousSequence2" />
         <item itemvalue="Application.AutonomousSequence" />
-        <item itemvalue="Application.session02loopsmethods.AutonomousSequence2 (1)" />
-        <item itemvalue="Application.session02loopsmethods.AutonomousSequence2" />
       </list>
     </recent_temporary>
   </component>
