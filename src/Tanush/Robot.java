@@ -4,6 +4,8 @@ public class Robot {
 
     // 1. Instance variables (properties of each robot)
     private String robotName;
+    private int ages;
+    private String abilit;
     private int batteryLevel;
     private int wheels;
 
@@ -14,6 +16,8 @@ public class Robot {
         wheels = wheelCount;
     }
 
+
+
     // 3. Method to display robot information
     public void displayInfo() {
         System.out.println("Robot Name: " + robotName);
@@ -22,7 +26,7 @@ public class Robot {
     }
 
     // 4. Method to simulate moving forward
-    public void moveForward() {
+    public void moveFrward() {
         System.out.println(robotName + " is moving forward!");
     }
 
