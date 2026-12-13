@@ -4,33 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6ca7052a-7cea-4898-b4c5-9151d612db36" name="Changes" comment=".xml file change">
-      <change afterPath="$PROJECT_DIR$/src/Tanush/session03classesobjects/RobotMain.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Tanush/session04inheritance/Robot.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Tanush/session04inheritance/RobotFamily.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/session03classesobjects/Robot.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/session03classesobjects/RobotMain.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FTC-Java-GitHub-Class.iml" beforeDir="false" afterPath="$PROJECT_DIR$/FTC-Java-GitHub-Class.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/Tanush/Robot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/Tanush/RobotMain.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session01javabasics/FirstRobotProgram.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session01javabasics/GlobalVariable.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session01javabasics/LocalVariable.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session02loopsmethods/AutonomousSequence.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session02loopsmethods/AutonomousSequence2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/CompetitionRobot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/PracticeRobot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/Robot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session04inheritance/RobotFamily.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/CompetitionRobot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/PracticeRobot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/Robot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/RobotCommands.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/FTC-Java-GitHub-Class/session05polymorphism/TestRobot.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Tanush/Robot.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Tanush/Robot.java" afterDir="false" />
-    </list>
+    <list default="true" id="6ca7052a-7cea-4898-b4c5-9151d612db36" name="Changes" comment=".xml file change" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
