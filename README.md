@@ -1,18 +1,18 @@
-# 🚀 Welcome to FTC Java Learning!
+#  Welcome to FTC Java Learning!
 
-Welcome to our **FTC Java Learning Repository!** 🤖
+Welcome to our **FTC Java Learning Repository!** 
 
 This repository is your learning space to explore Java programming, practice coding, and develop the skills needed to program real FTC robots.
 
-## 🎯 What Will You Learn?
+##  What Will You Learn?
 
-- ☕ **Java Programming:** Learn Java fundamentals and practice writing code.
-- 🐙 **GitHub:** Learn how to manage code, create branches, and collaborate with your teammates.
-- 🧠 **Problem Solving:** Break down challenges and find creative solutions.
+-  **Java Programming:** Learn Java fundamentals and practice writing code.
+-  **GitHub:** Learn how to manage code, create branches, and collaborate with your teammates.
+- **Problem Solving:** Break down challenges and find creative solutions.
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 Please follow the folder naming convention below to keep our repository organized.
 
@@ -43,7 +43,7 @@ FTC-Java-Learning/
 
 ---
 
-## 🌿 Step 1: Create Your Own Branch
+##  Step 1: Create Your Own Branch
 
 A branch lets you work on your code independently without directly changing the main branch.
 
@@ -71,7 +71,7 @@ Create a Pull Request(PR) from your branch to main for the instructor to review 
 
 ---
 
-## 💻 Step 2: Organize Your Code
+##  Step 2: Organize Your Code
 
 Once you have created your branch:
 
@@ -94,7 +94,7 @@ Keep your code organized so you and your teammates can easily understand it.
 
 ---
 
-## ✅ Step 3: Commit Your Changes
+##  Step 3: Commit Your Changes
 
 A **commit** is a snapshot of your changes. Every commit should have a clear message explaining what you changed.
 
@@ -122,7 +122,7 @@ Use this format for every commit:
 
 ---
 
-## 📤 Step 4: Push Your Changes to GitHub
+##  Step 4: Push Your Changes to GitHub
 
 After committing your changes, push your branch to GitHub so your work is saved and available for review.
 
@@ -140,7 +140,7 @@ Replace the example name and branch with your own.
 
 ---
 
-## 🔍 Step 5: Review and Share Your Work
+##  Step 5: Review and Share Your Work
 
 When you finish an exercise:
 
@@ -154,7 +154,7 @@ The instructor will guide you on when and how to merge approved work into the `m
 
 ---
 
-## ⭐ Our Team Guidelines
+##  Our Team Guidelines
 
 To make learning enjoyable and teamwork successful, please follow these guidelines:
 
@@ -168,12 +168,12 @@ To make learning enjoyable and teamwork successful, please follow these guidelin
 
 ---
 
-## 🎉 Let's Get Started!
+##  Let's Get Started!
 
 Your journey to becoming an FTC programmer starts here!
 
 Learn Java. Practice GitHub. Program robots. Solve problems. Build something amazing.
 
-**Code. Collaborate. Innovate. 🤖🚀**
+**Code. Collaborate. Innovate. **
 
 Happy Coding!
